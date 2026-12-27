@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../demake-harness/src/HelenginePlay/HelenginePlay.props" />
+  <PropertyGroup>
+    <AssemblyName>Cod4Partida</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../private/fng/FngRules.cs" Link="Campaign/FngRules.cs" />
+  </ItemGroup>
+</Project>

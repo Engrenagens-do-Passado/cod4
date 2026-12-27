@@ -1,0 +1,50 @@
+{
+  "Title": "Cod4 / Crash",
+  "Scale": 0.0254,
+  "X": -156,
+  "Y": 15,
+  "Z": 226,
+  "Yaw": 0,
+  "Pitch": 0,
+  "Hidden": [
+    "wc/sky_mp_crash",
+    "wc/utility_light_godray",
+    "wc/utility_light_hotspot"
+  ],
+  "HideMissing": true,
+  "Alpha": "decal|_dec$|_blend$|fence",
+  "NonSolid": "decal|_dec$|_blend$|^v_dec_|/ch_dec_|^wc/(sky_mp_crash|utility_light_godray|utility_light_hotspot|me_graphitti_3)$",
+  "Motion": {
+    "Forward": 4.826,
+    "Backward": 3.3782,
+    "Lateral": 3.8608,
+    "PeakAxis": true,
+    "AirSpeed": 4.826,
+    "ApexHeight": 0.9906
+  },
+  "JumpInterval": 0.5,
+  "Physics": {
+    "Height": 1.8,
+    "Radius": 0.32,
+    "Mass": 75,
+    "Gravity": 20.32,
+    "Integration": "Midpoint",
+    "GroundResponse": {
+      "DragRate": 5.5,
+      "AccelerationRate": 9,
+      "StopSpeed": 2.54,
+      "CutoffSpeed": 0.0254
+    },
+    "AirResponse": {
+      "DragRate": 0,
+      "AccelerationRate": 1,
+      "StopSpeed": 2.54,
+      "CutoffSpeed": 0
+    },
+    "StaticFriction": 0,
+    "DynamicFriction": 0,
+    "Restitution": 0,
+    "MaxSlopeDegrees": 48,
+    "Frequency": 120
+  }
+}
